@@ -23,11 +23,11 @@ PostgreSQL 15 (Persistent Docker Volume + Auto-Initialized Schema)
 ## Dashboard & Pipeline Preview
 
 ### Airflow DAG
-![Airflow DAG](images/airflow_dag.png)
+![Airflow DAG](Images/airflow_dag.png)
 
 ### Metabase Dashboard
-![Metabase Dashboard Top](images/dashboard_1.png)
-![Metabase Dashboard Bottom](images/dashboard_2.png)
+![Metabase Dashboard Top](Images/dashboard1.png)
+![Metabase Dashboard Bottom](Images/dashboard2.png)
 
 ## Tech Stack
 
