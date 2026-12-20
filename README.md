@@ -20,6 +20,15 @@ PostgreSQL 15 (Persistent Docker Volume + Auto-Initialized Schema)
         └──► Metabase   (Interactive BI Dashboards)
 ```
 
+## Dashboard & Pipeline Preview
+
+### Airflow DAG
+![Airflow DAG](images/airflow_dag.png)
+
+### Metabase Dashboard
+![Metabase Dashboard Top](images/dashboard_1.png)
+![Metabase Dashboard Bottom](images/dashboard_2.png)
+
 ## Tech Stack
 
 | Layer | Technology | Purpose |
